@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T15:25:16+09:00",
+  "generatedAt": "2026-12-25T09:12:37+09:00",
   "region": "seoul",
   "sources": [
     {
@@ -7003,46 +7003,6 @@
       "source": "manual"
     },
     {
-      "id": "lehmann-maupin-seoul-202611-kim-yun-shin",
-      "venueID": "lehmann-maupin-seoul",
-      "title": "김윤신: 새로운 연속 (In the Continuum)",
-      "artists": [
-        "김윤신"
-      ],
-      "startDate": "2026-11-05",
-      "endDate": "2026-12-24",
-      "media": [
-        "sculpture",
-        "painting"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "원로 작가 김윤신의 리만머핀 서울 개인전.",
-      "detailURL": "https://www.lehmannmaupin.com/exhibitions",
-      "isFree": true,
-      "priceNote": "무료",
-      "source": "manual"
-    },
-    {
-      "id": "perrotin-seoul-202611-ghadyanloo",
-      "venueID": "perrotin-seoul",
-      "title": "Paradise Opens Tomorrow",
-      "artists": [
-        "Mehdi Ghadyanloo"
-      ],
-      "startDate": "2026-11-05",
-      "endDate": "2026-12-24",
-      "media": [
-        "painting"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "착시 기법으로 정교한 건축 공간과 빛을 그리는 이란 화가의 국내 첫 개인전. 인간 존재의 불안과 희망을 다룹니다.",
-      "detailURL": "https://www.perrotin.com/en/events/paradise-opens-tomorrow-2026-seoul",
-      "isFree": true,
-      "source": "manual"
-    },
-    {
       "id": "sema-seo-seoul-202611-snake",
       "venueID": "sema-seo-seoul",
       "title": "탈피하지 못하는 뱀은",
@@ -7245,23 +7205,6 @@
       "source": "manual"
     },
     {
-      "id": "chapter-ii-202611-unknown",
-      "venueID": "chapter-ii",
-      "title": "Unknown",
-      "artists": [
-        "Kim Byoung Jin"
-      ],
-      "startDate": "2026-11-13",
-      "endDate": "2026-12-24",
-      "format": "solo",
-      "scale": "major",
-      "summary": "챕터투 레지던시 9기 작가 Kim Byoung Jin이 레지던시 기간 중 만든 신작을 선보이는 개인전이다.",
-      "imageURL": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite1647/usr/exhibitions/images/exhibitions/89/installation-view_08_kbj_unknown_2026_courtesy-of-chapter-ii.jpg",
-      "detailURL": "https://chapterii.org/exhibitions/89-kim-byoung-jin-unknown/",
-      "isFree": true,
-      "source": "manual"
-    },
-    {
       "id": "pkm-gallery-202611-floating-i",
       "venueID": "pkm-gallery",
       "title": "Floating I",
@@ -7441,26 +7384,6 @@
       "detailURL": "https://www.estherschipper.com/",
       "isFree": true,
       "priceNote": "무료",
-      "source": "manual"
-    },
-    {
-      "id": "fim-seoul-202611-plastikos",
-      "venueID": "fim-seoul",
-      "title": "《Plastikos》",
-      "artists": [
-        "이성경",
-        "한성우",
-        "최봉석"
-      ],
-      "startDate": "2026-11-21",
-      "endDate": "2026-12-24",
-      "media": [
-        "painting"
-      ],
-      "format": "group",
-      "scale": "major",
-      "summary": "세 화가가 이미지를 만들어 가는 과정에 주목한 3인전이다.",
-      "isFree": true,
       "source": "manual"
     },
     {
@@ -8261,16 +8184,6 @@
       "scale": "major",
       "summary": "갤러리 플래닛에서 열리는 홍세진 개인전이다.",
       "detailURL": "https://www.instagram.com/galleryplanet/reel/DgeGqENP7e4/",
-      "source": "manual"
-    },
-    {
-      "id": "gallery-vit-202612-at-the-edge-of-reality",
-      "venueID": "gallery-vit",
-      "title": "현실의 경계에서 At the Edge of Reality",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-24",
-      "scale": "major",
-      "detailURL": "https://galleryvit.com/exhibitions-current",
       "source": "manual"
     },
     {
