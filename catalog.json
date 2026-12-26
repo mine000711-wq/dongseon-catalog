@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T09:12:37+09:00",
+  "generatedAt": "2026-12-27T08:39:22+09:00",
   "region": "seoul",
   "sources": [
     {
@@ -6939,58 +6939,6 @@
       "source": "manual"
     },
     {
-      "id": "unaw-gallery-202610-unspoken-hour",
-      "venueID": "unaw-gallery",
-      "title": "젠야 다츠코 《The Unspoken Hour》",
-      "artists": [
-        "젠야 다츠코"
-      ],
-      "startDate": "2026-10-31",
-      "endDate": "2026-12-26",
-      "media": [
-        "painting"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "젠야 다츠코의 유화 신작을 모은 개인전이다.",
-      "isFree": true,
-      "source": "manual"
-    },
-    {
-      "id": "arario-gallery-seoul-202611-ahn-chang-hong-paradise",
-      "venueID": "arario-gallery-seoul",
-      "title": "AHN Chang Hong: Paradise",
-      "artists": [
-        "안창홍"
-      ],
-      "startDate": "2026-11-04",
-      "endDate": "2026-12-26",
-      "media": [
-        "painting",
-        "sculpture"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "아라리오갤러리 서울에서 열리는 안창홍 개인전이다.",
-      "imageURL": "https://www.arariogallery.com/custom_images/1200x630c/usr/images/press/main_image/items/86/86378dcb506b419fbf07f78bb3f4a22c/1-paradise-face-1-2026-pigment-print-acrylic-on-canvas-255-x-204-cm-daguerreotypist-park-seoungil-.jpg?focal=45,45",
-      "source": "manual"
-    },
-    {
-      "id": "artspace-h-202611-luna-yang",
-      "venueID": "artspace-h",
-      "title": "루나양 개인전",
-      "artists": [
-        "루나양"
-      ],
-      "startDate": "2026-11-04",
-      "endDate": "2026-12-26",
-      "format": "solo",
-      "scale": "major",
-      "summary": "루나양의 개인전이다.",
-      "detailURL": "https://www.artspaceh.com/",
-      "source": "manual"
-    },
-    {
       "id": "arko-art-center-202611-arko-leap",
       "venueID": "arko-art-center",
       "title": "2026 ARKO LEAP (지역예술도약지원 통합전시)",
@@ -7030,21 +6978,6 @@
       "scale": "major",
       "summary": "오사카에서 태어난 작가 미츠우치 노리토시의 전시다.",
       "detailURL": "https://eligeregallery.com/exhibitions/",
-      "source": "manual"
-    },
-    {
-      "id": "gallery-meme-202611-kim-seil",
-      "venueID": "gallery-meme",
-      "title": "바람으로 서는 것들",
-      "artists": [
-        "김세일"
-      ],
-      "startDate": "2026-11-11",
-      "endDate": "2026-12-26",
-      "format": "solo",
-      "scale": "major",
-      "summary": "5·6층 M'VOID에서 여는 김세일의 개인전이다.",
-      "detailURL": "https://www.gallerymeme.com/web/current.html",
       "source": "manual"
     },
     {
@@ -7179,29 +7112,6 @@
       "detailURL": "https://www.pacegallery.com/galleries/seoul/",
       "isFree": true,
       "priceNote": "무료",
-      "source": "manual"
-    },
-    {
-      "id": "artside-gallery-202611-holly",
-      "venueID": "artside-gallery",
-      "title": "Holly",
-      "artists": [
-        "김시종",
-        "Line Finderup",
-        "김연홍",
-        "박지혜",
-        "윤상윤",
-        "이지은",
-        "최호준",
-        "황지영"
-      ],
-      "startDate": "2026-11-13",
-      "endDate": "2026-12-26",
-      "format": "group",
-      "scale": "major",
-      "summary": "작가 여덟 명이 함께하는 연말 단체전이다.",
-      "imageURL": "https://d1n1w8ypbiyani.cloudfront.net/exhibition/ad_image/Holly_%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80_%EC%84%B8%EB%B6%80.jpg",
-      "detailURL": "https://www.artside.org/exhibition",
       "source": "manual"
     },
     {
@@ -7449,23 +7359,6 @@
       "source": "manual"
     },
     {
-      "id": "gallery-meme-202611-post-cipher",
-      "venueID": "gallery-meme",
-      "title": "Post-Cipher : 파고듦의 잔상",
-      "artists": [
-        "권지영",
-        "류세이",
-        "오유선"
-      ],
-      "startDate": "2026-11-25",
-      "endDate": "2026-12-26",
-      "format": "group",
-      "scale": "major",
-      "summary": "3층 M'cube에서 여는 권지영, 류세이, 오유선의 3인전이다.",
-      "detailURL": "https://www.gallerymeme.com/web/current.html",
-      "source": "manual"
-    },
-    {
       "id": "ilmin-museum-202611-mana",
       "venueID": "ilmin-museum",
       "title": "마나",
@@ -7567,23 +7460,6 @@
       "source": "sema"
     },
     {
-      "id": "mansion-nine-202611-moon-breath",
-      "venueID": "mansion-nine",
-      "title": "달이 기운 숨결로",
-      "artists": [
-        "이효선"
-      ],
-      "startDate": "2026-11-27",
-      "endDate": "2026-12-26",
-      "media": [
-        "painting"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "입이 없는 인물들이 연주되지 않는 악기와 가는 실로 이어지는 회화로, 소리 없는 교감을 그린 개인전.",
-      "source": "manual"
-    },
-    {
       "id": "mmca-seoul-202611-art-of-reading",
       "venueID": "mmca-seoul",
       "title": "읽기의 기술",
@@ -7643,18 +7519,6 @@
       "scale": "major",
       "summary": "이설희 큐레이터가 기획한 마리암 자프리의 개인전으로, 실린더의 올해 마지막 전시다.",
       "isFree": true,
-      "source": "manual"
-    },
-    {
-      "id": "tang-contemporary-seoul-202611-sangsang",
-      "venueID": "tang-contemporary-seoul",
-      "title": "상상 · Begegnung · Asombro",
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-26",
-      "format": "group",
-      "scale": "major",
-      "summary": "Yonni Park, Jeeeun Hong이 큐레이션한 탕 컨템포러리 서울 기획전이다.",
-      "detailURL": "https://www.tangcontemporary.com/exhibitions-en",
       "source": "manual"
     },
     {
@@ -7741,24 +7605,6 @@
       "scale": "major",
       "summary": "김유섭의 개인전이다.",
       "detailURL": "https://gallerybns.com/exhibition/",
-      "source": "manual"
-    },
-    {
-      "id": "gallery-now-202612-contemplating-landscape",
-      "venueID": "gallery-now",
-      "title": "풍경을 사유하다",
-      "artists": [
-        "남경민"
-      ],
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-26",
-      "media": [
-        "painting"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "남경민의 개인전으로, 실내 풍경에서 출발해 최근의 밤 풍경에 이른 회화를 선보인다.",
-      "detailURL": "https://kiaf.org/insights/64434",
       "source": "manual"
     },
     {
@@ -7959,21 +7805,6 @@
       "source": "manual"
     },
     {
-      "id": "gallery-hesed-202612-crossing-over",
-      "venueID": "gallery-hesed",
-      "title": "Crossing Over : 건너가는 사람",
-      "artists": [
-        "이희정"
-      ],
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-26",
-      "format": "solo",
-      "scale": "major",
-      "summary": "이희정의 개인전이다.",
-      "detailURL": "https://galleryhesed.com/exhibitions",
-      "source": "manual"
-    },
-    {
       "id": "gallery-ilho-202612-breath-of-nature",
       "venueID": "gallery-ilho",
       "title": "자연의 숨결, 흔적의 미학",
@@ -8071,24 +7902,6 @@
       "detailURL": "https://www.whitestone-gallery.com/blogs/gallery-exhibitions/kr-yuya-hashizume-122026",
       "isFree": true,
       "priceNote": "무료",
-      "source": "manual"
-    },
-    {
-      "id": "a-lounge-202612-swing-swing",
-      "venueID": "a-lounge",
-      "title": "Swing Swing",
-      "artists": [
-        "권용주",
-        "권현빈",
-        "지원김",
-        "써니킴",
-        "이형구"
-      ],
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-26",
-      "format": "group",
-      "scale": "major",
-      "summary": "패들러스와 함께 기획한 다섯 작가의 단체전이다.",
       "source": "manual"
     },
     {
@@ -8417,25 +8230,6 @@
       "summary": "2전시실에서 열리는 레픽 아나돌의 미디어 작품 전시다.",
       "detailURL": "https://www.centrepompidou-hanwha.kr/exhibition/detail?seq=186&status=INACTIVE",
       "priceNote": "성인 20,000원",
-      "source": "manual"
-    },
-    {
-      "id": "sahngup-euljiro-202612-sea-butterfly-3",
-      "venueID": "sahngup-euljiro",
-      "title": "김학량 《바다와 나비 III: 가자, 어디로든!》",
-      "artists": [
-        "김학량"
-      ],
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-26",
-      "media": [
-        "drawing",
-        "installation"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "분단 체제 속 '적'의 사물을 그려 온 연작의 세 번째이자 마지막 전시로, 드로잉 30여 점과 설치·스테인드글라스를 보여 준다.",
-      "isFree": true,
       "source": "manual"
     },
     {
