@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T08:39:22+09:00",
+  "generatedAt": "2026-12-28T08:53:04+09:00",
   "region": "seoul",
   "sources": [
     {
@@ -6225,7 +6225,7 @@
         "파블로 피카소"
       ],
       "startDate": "2025-10-02",
-      "endDate": "2027-05-30",
+      "endDate": "2027-01-03",
       "media": [],
       "format": "group",
       "scale": "major",
@@ -6477,25 +6477,6 @@
       "source": "mmca"
     },
     {
-      "id": "space-k-seoul-202607-friends-and-neighbors",
-      "venueID": "space-k-seoul",
-      "title": "친구, 그리고 이웃",
-      "artists": [
-        "KAWS"
-      ],
-      "startDate": "2026-07-23",
-      "endDate": "2026-12-27",
-      "media": [
-        "painting",
-        "sculpture"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "KAWS의 회화와 조각을 모은 개인전으로 12월 27일까지 열린다.",
-      "detailURL": "https://www.spacek.co.kr",
-      "source": "manual"
-    },
-    {
       "id": "whanki-museum-202607-collector-kim-hyang-an",
       "venueID": "whanki-museum",
       "title": "컬렉터 김향안, 그 후",
@@ -6520,25 +6501,6 @@
       "scale": "major",
       "summary": "본관에서 열리는 소장품 특별전으로 올해 말까지 이어진다.",
       "imageURL": "https://whankimuseum.org/wp-content/uploads/2026/07/KakaoTalk_20260723_204646979-960x1024.jpg",
-      "source": "manual"
-    },
-    {
-      "id": "sehwa-museum-202608-baselitz",
-      "venueID": "sehwa-museum",
-      "title": "게오르그 바젤리츠",
-      "artists": [
-        "Georg Baselitz"
-      ],
-      "startDate": "2026-08-13",
-      "endDate": "2026-12-27",
-      "media": [
-        "painting",
-        "sculpture"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "세화미술관의 올해 대표 전시로 12월 말까지 열린다.",
-      "imageURL": "https://sehwamuseum.org/wp-content/uploads/2026/07/20260706_014502.jpg",
       "source": "manual"
     },
     {
@@ -6634,28 +6596,6 @@
       "source": "manual"
     },
     {
-      "id": "leeum-202609-ousssmos",
-      "venueID": "leeum",
-      "title": "구정아: 우스모스",
-      "artists": [
-        "구정아"
-      ],
-      "startDate": "2026-09-05",
-      "endDate": "2026-12-27",
-      "media": [
-        "sculpture",
-        "installation",
-        "drawing"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "1990년대 초기작부터 리움 커미션 신작까지, 작은 일상 사물과 큰 조각을 나란히 놓고 중력과 균형, 보이지 않는 힘을 묻는 대규모 개인전. 빛이나 조건에 따라서만 보이는 작품도 있다.",
-      "detailURL": "https://www.leeumhoam.org/leeum/exhibition",
-      "isFree": false,
-      "priceNote": "성인 18,000원",
-      "source": "manual"
-    },
-    {
       "id": "ddp-202609-wayne-thiebaud",
       "venueID": "ddp",
       "title": "현대카드 컬처프로젝트 31 웨인 티보 전 <The Order of Things>",
@@ -6689,21 +6629,6 @@
       "scale": "standard",
       "summary": "서울공예박물관 전시1관 3층에서 열리는 특별전이다.",
       "isFree": true,
-      "source": "manual"
-    },
-    {
-      "id": "kandl-museum-202609-lheure-du-gouter",
-      "venueID": "kandl-museum",
-      "title": "《오후 네 시의 테이블: L'HEURE DU GOÛTER》",
-      "startDate": "2026-09-23",
-      "endDate": "2026-12-27",
-      "media": [
-        "craft"
-      ],
-      "format": "collection",
-      "scale": "minor",
-      "summary": "김지연 작가가 모은 유럽 테이블웨어를 보여 주는 전시다.",
-      "detailURL": "https://www.kandlmuseum.com/exhibitions/23-l-heure-du-gouter/",
       "source": "manual"
     },
     {
@@ -6855,73 +6780,6 @@
       "source": "manual"
     },
     {
-      "id": "art-sonje-center-202610-choi-haneul",
-      "venueID": "art-sonje-center",
-      "title": "최하늘: 이갈이",
-      "artists": [
-        "최하늘"
-      ],
-      "startDate": "2026-10-27",
-      "endDate": "2026-12-27",
-      "media": [
-        "sculpture"
-      ],
-      "format": "solo",
-      "scale": "standard",
-      "summary": "몽유병이나 취중 비틀거림처럼 몸이 의식과 어긋나는 순간을 조각 연작으로 풀어낸 개인전이다.",
-      "imageURL": "https://artsonje.org/wp-content/uploads/2026/09/20260928_034650.png",
-      "detailURL": "https://artsonje.org/exhibition/%ec%b5%9c%ed%95%98%eb%8a%98-%ec%9d%b4%ea%b0%88%ec%9d%b4-2/",
-      "source": "manual"
-    },
-    {
-      "id": "art-sonje-center-202610-koizumi-fire",
-      "venueID": "art-sonje-center",
-      "title": "고이즈미 메이로: 불, 어느 아카이브",
-      "artists": [
-        "고이즈미 메이로"
-      ],
-      "startDate": "2026-10-27",
-      "endDate": "2026-12-27",
-      "media": [
-        "drawing",
-        "media",
-        "sculpture",
-        "installation"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "전쟁과 국가주의의 기억이 사회에서 지워지는 과정을 목탄 드로잉, 3채널 영상, 조각, VR로 따라가는 개인전이다.",
-      "imageURL": "https://artsonje.org/wp-content/uploads/2026/09/2026-08-ASJC-meiro-insta-sq-02.png",
-      "detailURL": "https://artsonje.org/exhibition/%ea%b3%a0%ec%9d%b4%ec%a6%88%eb%af%b8-%eb%a9%94%ec%9d%b4%eb%a1%9c-%eb%b6%88-%ec%96%b4%eb%8a%90-%ec%95%84%ec%b9%b4%ec%9d%b4%eb%b8%8c-2/",
-      "source": "manual"
-    },
-    {
-      "id": "art-sonje-center-202610-verticals",
-      "venueID": "art-sonje-center",
-      "title": "버티컬즈",
-      "artists": [
-        "구나",
-        "김민훈",
-        "이다미",
-        "이립",
-        "전우진",
-        "최고은",
-        "황수연"
-      ],
-      "startDate": "2026-10-27",
-      "endDate": "2026-12-27",
-      "media": [
-        "sculpture",
-        "installation"
-      ],
-      "format": "group",
-      "scale": "standard",
-      "summary": "조각과 건축의 수직성을 남성성과 권위의 문제로 되묻는 작가 7인의 건축 반응형 작업을 지하, 한옥 정원, 옥상에서 볼 수 있다.",
-      "imageURL": "https://artsonje.org/wp-content/uploads/2026/09/KakaoTalk_20260928_131253590.png",
-      "detailURL": "https://artsonje.org/exhibition/%eb%b2%84%ed%8b%b0%ec%bb%ac%ec%a6%88-2/",
-      "source": "manual"
-    },
-    {
       "id": "daelim-museum-202610-dcf-collection",
       "venueID": "daelim-museum",
       "title": "《DCF COLLECTION: 대림문화재단 소장품전》",
@@ -6978,27 +6836,6 @@
       "scale": "major",
       "summary": "오사카에서 태어난 작가 미츠우치 노리토시의 전시다.",
       "detailURL": "https://eligeregallery.com/exhibitions/",
-      "source": "manual"
-    },
-    {
-      "id": "hyundai-hwarang-202611-imaginatio",
-      "venueID": "hyundai-hwarang",
-      "title": "IMAGINATIO",
-      "artists": [
-        "박민준"
-      ],
-      "startDate": "2026-11-11",
-      "endDate": "2026-12-27",
-      "media": [
-        "painting",
-        "drawing",
-        "sculpture"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "신화와 문학, 대중문화를 끌어와 상상 자체를 주제로 한 종이 작업 35점과 샹들리에 조각을 선보이는 개인전이다.",
-      "imageURL": "https://www.galleryhyundai.com/public/2026/10/22/12/3/57/f7179a44-c968-4d55-8f5c-2876b71ce818.resize_large.jpg",
-      "detailURL": "https://www.galleryhyundai.com/exhibition/view/17",
       "source": "manual"
     },
     {
@@ -7507,21 +7344,6 @@
       "source": "manual"
     },
     {
-      "id": "cylinder-two-202611-wellness-complex",
-      "venueID": "cylinder-two",
-      "title": "Maryam Jafri 《The Wellness Complex》",
-      "artists": [
-        "Maryam Jafri"
-      ],
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-27",
-      "format": "solo",
-      "scale": "major",
-      "summary": "이설희 큐레이터가 기획한 마리암 자프리의 개인전으로, 실린더의 올해 마지막 전시다.",
-      "isFree": true,
-      "source": "manual"
-    },
-    {
       "id": "whistle-202611-jungju-an-hovering",
       "venueID": "whistle",
       "title": "Jungju An: Hovering",
@@ -7605,23 +7427,6 @@
       "scale": "major",
       "summary": "김유섭의 개인전이다.",
       "detailURL": "https://gallerybns.com/exhibition/",
-      "source": "manual"
-    },
-    {
-      "id": "space-munjeong-202612-keep-lighting",
-      "venueID": "space-munjeong",
-      "title": "그렇게 내내 불을 밝히다 보면",
-      "artists": [
-        "윤의진"
-      ],
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-27",
-      "media": [
-        "painting"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "회화 14점으로, 삶의 의미를 태도에서 찾고 좌절 뒤 다시 시작하는 마음을 그린 개인전.",
       "source": "manual"
     },
     {
@@ -7714,23 +7519,6 @@
       "scale": "major",
       "summary": "문민이 직접 빚은 종이 위에 여러 겹의 장면을 포개, 아직 오지 않은 내일에 대한 기대와 불안을 담은 개인전이다.",
       "detailURL": "https://www.instagram.com/thisweekendroom_official/p/DgeWBVrgXa8/",
-      "source": "manual"
-    },
-    {
-      "id": "chamber-seongbuk-202612-phantom-circuit",
-      "venueID": "chamber-seongbuk",
-      "title": "팬텀 서킷 (Phantom Circuit)",
-      "artists": [
-        "김한울"
-      ],
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-27",
-      "media": [
-        "installation"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "빛과 진동, 회전 운동을 공간에 옮긴 김한울의 개인전이다.",
       "source": "manual"
     },
     {
@@ -7831,20 +7619,6 @@
       "scale": "major",
       "summary": "예화랑에서 12월 한 달 동안 여는 전시다.",
       "detailURL": "https://www.galleryyeh.com/exhibition",
-      "source": "manual"
-    },
-    {
-      "id": "jungganjijeom-1-202612-taps",
-      "venueID": "jungganjijeom-1",
-      "title": "탭스 (taps)",
-      "artists": [
-        "노오경"
-      ],
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-27",
-      "format": "solo",
-      "scale": "major",
-      "summary": "노오경의 개인전이다.",
       "source": "manual"
     },
     {
@@ -8441,9 +8215,9 @@
       "scale": "major",
       "summary": "1925년 파리로 건너간 이종우를 시작으로 1950~70년대 프랑스에서 활동한 한국 작가들의 삶과 예술을 조명하는 한·불 수교 140주년 기념전.",
       "imageURL": "https://www.mmca.go.kr/upload/exhibition/2026/11/2026113009583037316057.gif",
-      "detailURL": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=1&exhId=202601120002030",
+      "detailURL": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=2&exhId=202601120002030",
       "isFree": false,
-      "priceNote": "2,000원(덕수궁 입장료 1,000원 별도)",
+      "priceNote": "2,000원",
       "source": "manual+mmca"
     },
     {
