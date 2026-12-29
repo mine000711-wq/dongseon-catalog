@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T08:53:04+09:00",
+  "generatedAt": "2026-12-29T11:56:47+09:00",
   "region": "seoul",
   "sources": [
     {
@@ -6225,7 +6225,7 @@
         "파블로 피카소"
       ],
       "startDate": "2025-10-02",
-      "endDate": "2027-01-03",
+      "endDate": "2027-05-30",
       "media": [],
       "format": "group",
       "scale": "major",
@@ -7744,21 +7744,6 @@
       "source": "manual"
     },
     {
-      "id": "gallery-grimson-202612-anonymity",
-      "venueID": "gallery-grimson",
-      "title": "조병왕 개인전 - Anonymity",
-      "artists": [
-        "조병왕"
-      ],
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-28",
-      "format": "solo",
-      "scale": "major",
-      "summary": "갤러리 그림손이 기획한 조병왕의 초대 개인전이다.",
-      "detailURL": "https://grimson.co.kr/exhibition/view.php?ex_idx=519",
-      "source": "manual"
-    },
-    {
       "id": "gallery-planet-202612-multiple-focus",
       "venueID": "gallery-planet",
       "title": "멀티플 포커스 Multiple Focus",
@@ -8215,9 +8200,9 @@
       "scale": "major",
       "summary": "1925년 파리로 건너간 이종우를 시작으로 1950~70년대 프랑스에서 활동한 한국 작가들의 삶과 예술을 조명하는 한·불 수교 140주년 기념전.",
       "imageURL": "https://www.mmca.go.kr/upload/exhibition/2026/11/2026113009583037316057.gif",
-      "detailURL": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=2&exhId=202601120002030",
+      "detailURL": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=1&exhId=202601120002030",
       "isFree": false,
-      "priceNote": "2,000원",
+      "priceNote": "2,000원(덕수궁 입장료 1,000원 별도)",
       "source": "manual+mmca"
     },
     {
