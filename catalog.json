@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T11:56:47+09:00",
+  "generatedAt": "2026-12-30T10:20:03+09:00",
   "region": "seoul",
   "sources": [
     {
@@ -6230,7 +6230,7 @@
       "format": "group",
       "scale": "major",
       "summary": "모네, 피카소, 아이 웨이웨이 등 해외 작가 33명의 소장품 44점을 모은 전시. 미술관이 가진 해외 명작을 소개합니다.",
-      "imageURL": "https://www.mmca.go.kr/upload/exhibition/2025/09/2025090801003815116883.gif",
+      "imageURL": "https://www.mmca.go.kr/upload/exhibition/2026/12/2026122903271132617028.png",
       "detailURL": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=1&exhId=202508210001995",
       "isFree": false,
       "priceNote": "과천 전시관람권 3,000원",
@@ -7593,24 +7593,6 @@
       "source": "manual"
     },
     {
-      "id": "gallery-ilho-202612-breath-of-nature",
-      "venueID": "gallery-ilho",
-      "title": "자연의 숨결, 흔적의 미학",
-      "artists": [
-        "이우환",
-        "이배",
-        "김재선",
-        "윤병락"
-      ],
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-29",
-      "format": "group",
-      "scale": "major",
-      "summary": "이우환, 이배, 김재선, 윤병락 네 작가의 작품을 함께 거는 단체전이다.",
-      "detailURL": "https://kiaf.org/insights/64440",
-      "source": "manual"
-    },
-    {
       "id": "gallery-yeh-202612-poetic-thought-and-image",
       "venueID": "gallery-yeh",
       "title": "시상(詩想)과 심상(心象)",
@@ -7759,25 +7741,6 @@
       "source": "manual"
     },
     {
-      "id": "leehwaik-gallery-202612-make-believe",
-      "venueID": "leehwaik-gallery",
-      "title": "Make-believe",
-      "artists": [
-        "박기일"
-      ],
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-29",
-      "media": [
-        "painting",
-        "sculpture"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "박기일의 회화 연작과 조각 한 점을 선보이는 개인전이다.",
-      "detailURL": "http://www.leehwaikgallery.com/exhibition/make-believe",
-      "source": "manual"
-    },
-    {
       "id": "sema-nam-seoul-202612-adaptation-dynamics",
       "venueID": "sema-nam-seoul",
       "title": "적응의 역학",
@@ -7901,25 +7864,6 @@
       "summary": "작가 장지아의 개인전으로 대안공간 루프의 을지로 신공간에서 열린다.",
       "detailURL": "http://www.altspaceloop.com/exhibitions/changjia",
       "isFree": true,
-      "source": "manual"
-    },
-    {
-      "id": "hall-1-202612-precarious-morning",
-      "venueID": "hall-1",
-      "title": "《여전히 위태로운 아침을 맞이하고, 맞이하고,》",
-      "artists": [
-        "권세정",
-        "김민성",
-        "새훈",
-        "신정균",
-        "이솝이",
-        "홍도연"
-      ],
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-29",
-      "format": "group",
-      "scale": "major",
-      "summary": "재난을 해결할 문제로만 보지 않고, 재난과 상실을 생각하는 다른 길을 여섯 작가의 작업으로 살피는 단체전이다.",
       "source": "manual"
     },
     {
