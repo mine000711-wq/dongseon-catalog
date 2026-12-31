@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T10:20:03+09:00",
+  "generatedAt": "2026-12-31T10:01:55+09:00",
   "region": "seoul",
   "sources": [
     {
@@ -6952,24 +6952,6 @@
       "source": "manual"
     },
     {
-      "id": "pkm-gallery-202611-floating-i",
-      "venueID": "pkm-gallery",
-      "title": "Floating I",
-      "artists": [
-        "정영도"
-      ],
-      "startDate": "2026-11-13",
-      "endDate": "2026-12-30",
-      "media": [
-        "painting"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "정영도의 개인전으로 PKM갤러리 2026년 마지막 전시다.",
-      "imageURL": "https://static-assets.artlogic.net/w_2020,h_1160,c_limit/exhibit-e/5d5eccf1a5aa2ced538b4567/f2529c77948cdbee1106a15831cf572c.jpeg",
-      "source": "manual"
-    },
-    {
       "id": "space-isu-202611-loading-zone",
       "venueID": "space-isu",
       "title": "《로딩존》",
@@ -7150,23 +7132,6 @@
       "summary": "1전시실에서 열리는 마르크 샤갈 전시다.",
       "detailURL": "https://www.centrepompidou-hanwha.kr/exhibition/detail?seq=174&status=ACTIVE",
       "priceNote": "성인 25,000원",
-      "source": "manual"
-    },
-    {
-      "id": "mo-by-can-202611-scrap-screen-story",
-      "venueID": "mo-by-can",
-      "title": "스크랩, 스크린, 스토리 (Scrap, Screen, Story)",
-      "artists": [
-        "박지나",
-        "오승언",
-        "정이지"
-      ],
-      "startDate": "2026-11-24",
-      "endDate": "2026-12-30",
-      "format": "group",
-      "scale": "major",
-      "summary": "캔파운데이션 명륜동 작업실 입주 작가 세 명의 결과보고전이다.",
-      "isFree": true,
       "source": "manual"
     },
     {
@@ -7360,21 +7325,6 @@
       "scale": "major",
       "summary": "지질학적 시간, 디지털 이미지, 사회적 기억을 '밤의 감각'으로 엮는 안정주의 개인전. 서울문화재단 지원.",
       "detailURL": "https://whistlewhistle.kr/exhibitions",
-      "source": "manual"
-    },
-    {
-      "id": "willing-n-dealing-202611-joy-of-defeat",
-      "venueID": "willing-n-dealing",
-      "title": "패배의 즐거움",
-      "artists": [
-        "박노완"
-      ],
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-30",
-      "format": "solo",
-      "scale": "major",
-      "summary": "박노완의 개인전이다.",
-      "detailURL": "https://www.willingndealing.org/a-parknohwan2026",
       "source": "manual"
     },
     {
@@ -7676,17 +7626,6 @@
       "source": "manual"
     },
     {
-      "id": "insa-gallery-202612-untroubled-afternoon",
-      "venueID": "insa-gallery",
-      "title": "Untroubled Afternoon – 근심없는 오후",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-30",
-      "scale": "major",
-      "summary": "한 해의 끝에 여는 인사갤러리의 전시다.",
-      "detailURL": "https://insagallery.net/current/",
-      "source": "manual"
-    },
-    {
       "id": "sema-nam-seoul-202612-kwon-jinkyu",
       "venueID": "sema-nam-seoul",
       "title": "권진규의 영원한 집",
@@ -7896,24 +7835,6 @@
       "scale": "major",
       "summary": "나무 모양 목조 구조물에 작가 스물네 명의 작품을 걸어 한 해를 마무리하는 단체전이다.",
       "isFree": true,
-      "source": "manual"
-    },
-    {
-      "id": "wwnn-202612-daphne",
-      "venueID": "wwnn",
-      "title": "다프네, 다프네, 다프네 (Daphne, Daphne, Daphne)",
-      "artists": [
-        "제갈선"
-      ],
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-30",
-      "media": [
-        "painting",
-        "photography"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "다프네 신화를 작가의 경험으로 다시 읽는 제갈선의 회화 중심 개인전이다.",
       "source": "manual"
     },
     {
