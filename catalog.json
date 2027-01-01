@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T10:01:55+09:00",
+  "generatedAt": "2027-01-01T10:23:04+09:00",
   "region": "seoul",
   "sources": [
     {
@@ -6477,33 +6477,6 @@
       "source": "mmca"
     },
     {
-      "id": "whanki-museum-202607-collector-kim-hyang-an",
-      "venueID": "whanki-museum",
-      "title": "컬렉터 김향안, 그 후",
-      "startDate": "2026-07-24",
-      "endDate": "2026-12-31",
-      "format": "collection",
-      "scale": "standard",
-      "summary": "달관에서 열리는 환기재단 소장품 전시다.",
-      "imageURL": "https://whankimuseum.org/wp-content/uploads/2026/07/KakaoTalk_20260723_204448245.jpg",
-      "source": "manual"
-    },
-    {
-      "id": "whanki-museum-202607-highlights-2",
-      "venueID": "whanki-museum",
-      "title": "환기미술관 하이라이트 II",
-      "startDate": "2026-07-24",
-      "endDate": "2026-12-31",
-      "media": [
-        "painting"
-      ],
-      "format": "collection",
-      "scale": "major",
-      "summary": "본관에서 열리는 소장품 특별전으로 올해 말까지 이어진다.",
-      "imageURL": "https://whankimuseum.org/wp-content/uploads/2026/07/KakaoTalk_20260723_204646979-960x1024.jpg",
-      "source": "manual"
-    },
-    {
       "id": "futura-seoul-202608-es-devlin",
       "venueID": "futura-seoul",
       "title": "Es Devlin 《Come Home Again》",
@@ -6821,21 +6794,6 @@
       "scale": "standard",
       "summary": "서서울미술관의 뉴미디어 신진작가전이다.",
       "isFree": true,
-      "source": "manual"
-    },
-    {
-      "id": "eligere-202611-forms-of-remembering",
-      "venueID": "eligere",
-      "title": "Forms of Remembering",
-      "artists": [
-        "Noritoshi Mitsuuchi"
-      ],
-      "startDate": "2026-11-06",
-      "endDate": "2026-12-31",
-      "format": "solo",
-      "scale": "major",
-      "summary": "오사카에서 태어난 작가 미츠우치 노리토시의 전시다.",
-      "detailURL": "https://eligeregallery.com/exhibitions/",
       "source": "manual"
     },
     {
@@ -7346,25 +7304,6 @@
       "source": "manual"
     },
     {
-      "id": "sahngup-yongsan-202612-touched-brushed",
-      "venueID": "sahngup-yongsan",
-      "title": "정서인 《Touched, Brushed, Left Behind》",
-      "artists": [
-        "정서인"
-      ],
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-31",
-      "media": [
-        "painting",
-        "installation"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "한지를 태우고 겹쳐 풍경을 추상 화면으로 다시 짜는 정서인의 개인전이다.",
-      "isFree": true,
-      "source": "manual"
-    },
-    {
       "id": "gallery-bns-202612-floating-view-26",
       "venueID": "gallery-bns",
       "title": "Floating View 26",
@@ -7543,34 +7482,6 @@
       "source": "manual"
     },
     {
-      "id": "gallery-yeh-202612-poetic-thought-and-image",
-      "venueID": "gallery-yeh",
-      "title": "시상(詩想)과 심상(心象)",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-31",
-      "scale": "major",
-      "summary": "예화랑에서 12월 한 달 동안 여는 전시다.",
-      "detailURL": "https://www.galleryyeh.com/exhibition",
-      "source": "manual"
-    },
-    {
-      "id": "night-shift-202612-panoramique",
-      "venueID": "night-shift",
-      "title": "Draft 0.5 태현영: Panoramique",
-      "artists": [
-        "태현영"
-      ],
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-31",
-      "media": [
-        "painting"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "태현영의 회화를 보여 주는 개인전이다.",
-      "source": "manual"
-    },
-    {
       "id": "pageroom8-202612-wayu",
       "venueID": "pageroom8",
       "title": "와유 臥遊 [WAYU] - Landscapes of the Mind (마음은 풍경 속을 노닌다)",
@@ -7608,21 +7519,6 @@
       "detailURL": "https://www.whitestone-gallery.com/blogs/gallery-exhibitions/kr-yuya-hashizume-122026",
       "isFree": true,
       "priceNote": "무료",
-      "source": "manual"
-    },
-    {
-      "id": "garam-gallery-202612-flow-horizon",
-      "venueID": "garam-gallery",
-      "title": "Flow, Horizon",
-      "artists": [
-        "구상희"
-      ],
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-31",
-      "format": "solo",
-      "scale": "major",
-      "summary": "구상희의 개인전으로, 색 띠가 겹겹이 놓인 레진 작업을 선보인다.",
-      "detailURL": "https://kiaf.org/insights/64458",
       "source": "manual"
     },
     {
@@ -7692,45 +7588,6 @@
       "source": "manual"
     },
     {
-      "id": "yeemock-gallery-202612-in-silence-in-process",
-      "venueID": "yeemock-gallery",
-      "title": "In Silence, In Process 침묵과 과정",
-      "artists": [
-        "오인영",
-        "김혜영",
-        "형세린",
-        "김중옥",
-        "박상아",
-        "김수지",
-        "이지은",
-        "김서연"
-      ],
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-31",
-      "format": "group",
-      "scale": "major",
-      "summary": "작가 여덟 명이 함께하는 단체전이다.",
-      "detailURL": "https://yeemockgallery.co.kr/",
-      "source": "manual"
-    },
-    {
-      "id": "can-old-house-202612-swan-lee-drawings",
-      "venueID": "can-old-house",
-      "title": "Drawings",
-      "artists": [
-        "이수안"
-      ],
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-31",
-      "media": [
-        "drawing"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "이수안의 드로잉 개인전이다.",
-      "source": "manual"
-    },
-    {
       "id": "sema-buk-seoul-202612-sound-always-alive",
       "venueID": "sema-buk-seoul",
       "title": "사운드는 언제나 살아있다",
@@ -7768,25 +7625,6 @@
       "scale": "major",
       "summary": "소리를 매개로 한 국제교류전으로 1·2층 전시실 4곳을 쓴다.",
       "detailURL": "https://news.seoul.go.kr/culture/?p=535428",
-      "source": "manual"
-    },
-    {
-      "id": "ten-to-the-n-202612-boxful",
-      "venueID": "ten-to-the-n",
-      "title": "서희 《BOXFUL》",
-      "artists": [
-        "서희"
-      ],
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-31",
-      "media": [
-        "installation",
-        "sculpture"
-      ],
-      "format": "solo",
-      "scale": "major",
-      "summary": "베를린과 서울을 오가는 서희가 조각적 개입·오브제·드로잉·영상을 엮은 공간 설치 개인전이다.",
-      "isFree": true,
       "source": "manual"
     },
     {
@@ -7869,23 +7707,6 @@
       "scale": "major",
       "summary": "안은샘의 개인전이다. 첫날(12.15)은 오후 5시부터 볼 수 있다.",
       "isFree": true,
-      "source": "manual"
-    },
-    {
-      "id": "woong-gallery-202612-three-windows",
-      "venueID": "woong-gallery",
-      "title": "세개의 창",
-      "artists": [
-        "김무열",
-        "모현서",
-        "이헌정"
-      ],
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-31",
-      "format": "group",
-      "scale": "major",
-      "summary": "김무열, 모현서, 이헌정 세 작가가 함께하는 전시다.",
-      "detailURL": "http://www.woonggallery.com/exhibition/index.jsp?syear=2026",
       "source": "manual"
     },
     {
